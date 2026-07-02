@@ -1,0 +1,184 @@
+/* Aqui tem todos os estilos que foram utilizados na criação e desenvolvimento do site, eu acabei esquecendo de comentar de comentar ao longo do desenvolvimento então alguns não terão comentários ou terão poucos.*/
+*{
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+/* Configurações do titulo principal. */
+.titulo{
+    text-align:center;
+    color:rgb(109, 44, 1);
+    background-color: #d2691e;
+    padding: 3%;
+    font-size: 60px;
+    text-shadow: 5px 5px 10px rgb(110, 63, 1);
+    box-shadow: 5px 5px 10px gray;
+}
+/* Configurações do menu de navegação. */
+.container_menu{
+    background-color: #d2691e;
+    font-size: 30px;
+    font-family: arial;
+    color:#a75216;
+    gap: 2%;
+    box-shadow: 5px 5px 10px gray;
+    width: 20%;
+    border-radius: 20px;
+    text-align: center;
+}
+/* Configurações dos links do menu. */
+a:hover{
+    gap: 2%;
+    background-color:#cc9670;
+}
+ /* Configurações do link do menu. */
+a{
+    background-color: #d2691e;
+    font-size: 30px;
+    font-family: arial;
+    color:#a75216;
+    gap: 2%;
+    box-shadow: 5px 5px 10px rgb(153, 83, 3);
+    width: 20%;
+    border-radius: 20px;
+    text-align: center;
+    gap: 2%;
+    color:#8b4412;
+    text-decoration: none;
+    text-align: center;
+    text-shadow: 5px 5px 10px rgb(110, 63, 1);
+}
+/* Configurações do banner. */
+.banner{
+    display: flex;
+    height: 150px;
+    width: 100%;
+    border: solid 2px rgb(219, 123, 13);
+    font-size: 90px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(199, 100, 8);
+    color: rgb(122, 57, 3);
+    border-radius: 660px;
+    width: 55%;
+    margin-left: 23%;
+    box-shadow: 5px 5px 10px gray;
+    text-shadow: 5px 5px 10px rgb(110, 63, 1);
+}
+/* Configurações da navegação. */
+nav{
+    display: flex;
+    gap: 2%;
+    justify-content: center;
+}
+/* Configurações do conteúdo principal do site. */
+.conteúdo{
+    font-family: arial;
+    background-color: #ebd9c9;
+    font-size: 30px;
+    padding: 2%;
+    width: 60%;
+    margin-left: 20%;
+    justify-content: center;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px gray;
+}
+/* Configurações do corpo do documento. */
+body{
+    background-color: #f5deb3;
+}
+.conteúdo{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+/* Configurações das caixas de conteúdo. */
+.caixa_1{
+    flex: 1;
+    background-color: #ffffff;
+    color: #8b4412;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 4px gray;
+    max-width: 500px;
+    border: 1px solid #8b4412;
+}
+.caixa_2{
+    flex: 1;
+    background-color: #ffffff;
+    color: #8b4412;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 4px gray;
+    max-width: 500px;
+    border: 1px solid #8b4412;
+}
+/* Configurações do subtítulo. */
+.subtitulo{
+    text-align:center;
+    color:rgb(109, 44, 1);
+    background-color: #d2691e;
+    padding: 3%;
+    font-size: 40px;
+    text-shadow: 5px 5px 10px rgb(110, 63, 1);
+    box-shadow: 5px 5px 10px gray;
+    width: 30%;
+    margin-left: 32%;
+    border-radius: 80px;
+}
+/* Configurações da galeria de imagens. */
+.Galeria{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px;
+    align-items: center;
+    gap: 30px;
+}
+/* Configurações dos itens da galeria. */
+.item1, .item2, .item3{
+   background-color: #ebd9c9;
+   width: 900px;
+   border-radius: 40px;
+   box-shadow: 5px 5px 10px gray;
+   object-fit: cover;
+   justify-content: center;
+   align-items: center;
+   padding: 20px;
+   display: flex;
+}
+.item1 img, .item2 img, .item3 img{
+    width: 90%;
+    height: auto;
+    border-radius: 40px;
+    object-fit: cover;
+}
+/* Configurações do segundo subtítulo. */
+.subtitulo2{
+    text-align:center;
+    color:rgb(109, 44, 1);
+    background-color: #d2691e;
+    padding: 3%;
+    font-size: 40px;
+    text-shadow: 5px 5px 10px rgb(110, 63, 1);
+    box-shadow: 5px 5px 10px gray;
+    width: 20%;
+    margin-left: 37%;
+    border-radius: 80px;
+}
+/* Configurações do rodapé. */
+.rodapé{
+    background-color: #d2691e;
+    color: #8b4412;
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    box-shadow: 5px 5px 10px gray;
+}
+/* Configurações do link do Instagram. */
+.instagram{
+    color: #8b4412;
+    text-decoration: none;
+    font-size: 20px;
+}
